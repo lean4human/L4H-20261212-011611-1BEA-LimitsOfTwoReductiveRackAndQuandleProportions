@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-011611-1BEA-LimitsOfTwoReductiveRackAndQuandleProportions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $r(n)$ and $q(n)$ count the isomorphism classes of racks and quandles of order $n$, respectively. Let $r_{\\mathrm{2\\text{-}red}}(n)$ and $q_{\\mathrm{2\\text{-}red}}(n)$ count the two-reductive classes in the respective families.\n\nAs the order runs through all positive integers, determine the following limits, if they exist.\n\n$$\\lim_{n\\to\\infty}\\frac{r_{\\mathrm{2\\text{-}red}}(n)}{r(n)}\\qquad\\text{and}\\qquad\\lim_{n\\to\\infty}\\frac{q_{\\mathrm{2\\text{-}red}}(n)}{q(n)}.$$\n\nFor each ratio, give its exact limit value and prove convergence, or prove that it has no real limit.",
+          "title": "Limiting proportions of two-reductive racks and quandles",
+          "value": "The limits would quantify how prevalent two-reductivity is among the isomorphism classes of finite racks and quandles. Estimates for the leading growth of the total counts give coarser information."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $r(n)$ 与 $q(n)$ 分别表示 $n$ 阶 rack 与 quandle 的同构类数。令 $r_{\\mathrm{2\\text{-}red}}(n)$ 与 $q_{\\mathrm{2\\text{-}red}}(n)$ 表示各自族中的二约化同构类数。\n\n当阶数遍历所有正整数并趋于无穷时，求下列极限（若存在）。\n\n$$\\lim_{n\\to\\infty}\\frac{r_{\\mathrm{2\\text{-}red}}(n)}{r(n)}\\qquad\\text{和}\\qquad\\lim_{n\\to\\infty}\\frac{q_{\\mathrm{2\\text{-}red}}(n)}{q(n)}.$$\n\n对每个比例，若收敛则给出确切极限值并证明收敛，否则证明实数极限不存在。",
+          "title": "二约化 rack 与 quandle 的比例极限",
+          "value": "这些极限刻画二约化在有限 rack 与 quandle 的同构类中有多普遍。总类数的主阶增长估计只提供较粗的渐近信息。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Petr Vojtěchovský",
+          "Seung Yeop Yang"
+        ],
+        "locator": "Problem Six dot Two in Section Six on page fourteen. The opening of Section One on page one defines racks and quandles. Section One, subsection One, on page two defines two-reductivity. Subsection Two and the first two tables specify the isomorphism-class counts.",
+        "path": "README.md",
+        "prior_credit": "Petr Vojtěchovský and Seung Yeop Yang posed the two limit questions together. Simon R. Blackburn and Matthew Ashford with Oliver Riordan obtained growth estimates for the total counts, as discussed in Section One, subsection Two.",
+        "revision": "4f4cbc0e98d3dda01b44baa626a182453cf7a4b0",
+        "sha256": "991f4428977f79bcce3a0315a28917064a07215e9a44edd6bee3350ba7d3160c"
+      },
+      "state": "preparing",
+      "target_digest": "934f3dd125ea23589268bc54ae3d3901451b76ffdfe47c9177a2f7d7f51bc02d"
+    }
+  }
 }
